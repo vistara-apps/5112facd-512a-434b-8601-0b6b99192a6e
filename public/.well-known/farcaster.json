@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "ProbBet AI",
+    "subtitle": "Built with Zara",
+    "description": "ProbBet AI is a Base Mini App built with Zara.",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://5112facd512a434b86010b6b99192a6e-v7ob.vercel.app",
+    "splashImageUrl": "https://5112facd512a434b86010b6b99192a6e-v7ob.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "heroImageUrl": "https://5112facd512a434b86010b6b99192a6e-v7ob.vercel.app/image.png",
+    "tagline": "ProbBet AI",
+    "screenshotUrls": [
+      "https://5112facd512a434b86010b6b99192a6e-v7ob.vercel.app/screenshot.png",
+      "https://5112facd512a434b86010b6b99192a6e-v7ob.vercel.app/screenshot.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "webhookUrl": "https://5112facd512a434b86010b6b99192a6e-v7ob.vercel.app/api/webhook"
+  }
+}

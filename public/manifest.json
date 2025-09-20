@@ -1,0 +1,14 @@
+{
+  "name": "ProbBet AI",
+  "description": "ProbBet AI is a Base Mini App built with Zara.",
+  "image": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=OG",
+  "external_url": "https://5112facd-512a-434b-8601-0b6b99192a6e.vercel.app",
+  "properties": {
+    "app": {
+      "name": "ProbBet AI",
+      "description": "ProbBet AI is a Base Mini App built with Zara.",
+      "url": "https://5112facd-512a-434b-8601-0b6b99192a6e.vercel.app",
+      "icon": "https://0co.to/images/zara-2.png"
+    }
+  }
+}
