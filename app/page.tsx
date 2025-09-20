@@ -4,7 +4,7 @@ import { Navigation } from '../components/Navigation';
 
 export default function HomePage() {
   return (
-    <div className="min-h-screen bg-background">
+    <div className="min-h-screen bg-gray-900">
       <Header />
       <main className="px-4 py-6 pb-20">
         <MatchList />
